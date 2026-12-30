@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="761.0" prefWidth="540.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="de.oop3.dlg.scene.AuftraglisteController">
+   <children>
+      <TableView fx:id="tv_auftrag" layoutX="38.0" layoutY="88.0" prefHeight="499.0" prefWidth="465.0">
+         <columns>
+            <TableColumn fx:id="tc_AuftragNr" prefWidth="83.0" text="Auftrag-ID" />
+            <TableColumn fx:id="tc_KundenNr" prefWidth="85.0" text="Kunden-ID" />
+            <TableColumn fx:id="tc_datum" prefWidth="128.0" text="Datum" />
+            <TableColumn fx:id="tc_beschreibung" prefWidth="168.0" text="Beschreibung" />
+         </columns>
+      </TableView>
+      <Label layoutX="212.0" layoutY="35.0" text="Aufträge">
+         <font>
+            <Font name="System Bold" size="28.0" />
+         </font>
+      </Label>
+      <Button fx:id="bt_backToHauptMenue" layoutX="397.0" layoutY="691.0" mnemonicParsing="false" onAction="#bt_backToHauptMenue" text="Zum Hauptmenü" />
+      <Button fx:id="bt_selectAuftrag" layoutX="234.0" layoutY="691.0" mnemonicParsing="false" onAction="#selectAuftrag" text="Auswählen" />
+      <Button fx:id="bt_aktualisieren" layoutX="38.0" layoutY="691.0" mnemonicParsing="false" onAction="#bt_aktualisieren" text="Aktualisieren" />
+      <Label fx:id="l_selectedAuftrag" layoutX="74.0" layoutY="601.0" prefHeight="77.0" prefWidth="393.0" text="." />
+   </children>
+</AnchorPane>

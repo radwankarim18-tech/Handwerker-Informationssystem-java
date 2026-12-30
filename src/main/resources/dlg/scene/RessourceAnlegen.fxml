@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="448.0" prefWidth="683.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="de.oop3.dlg.scene.RessourceAnlegenController">
+   <children>
+      <Label layoutX="225.0" layoutY="36.0" prefHeight="34.0" prefWidth="204.0" text="Ressource anlegen">
+         <font>
+            <Font name="System Bold" size="23.0" />
+         </font>
+      </Label>
+      <TextField fx:id="tf_name" layoutX="58.0" layoutY="130.0" />
+      <TextField fx:id="tf_art" layoutX="58.0" layoutY="209.0" />
+      <TextField fx:id="tf_kostensatz" layoutX="58.0" layoutY="291.0" />
+      <Button fx:id="bt_backToHauptMenue" layoutX="542.0" layoutY="377.0" mnemonicParsing="false" onAction="#backToHauptMenue" text="Zum Hauptmenü" />
+      <Button fx:id="bt_speichern" layoutX="224.0" layoutY="377.0" mnemonicParsing="false" onAction="#speichern" text="Speichern" />
+      <Label fx:id="l_ergebnis" layoutX="258.0" layoutY="136.0" prefHeight="197.0" prefWidth="390.0" text="." />
+      <Label layoutX="115.0" layoutY="96.0" text="Name:" />
+      <Label layoutX="42.0" layoutY="173.0" text="Art (z.B. Geselle, Maschine, Meister):" />
+      <Label layoutX="91.0" layoutY="257.0" text="Kostensatz in €:" />
+      <Label fx:id="l_ergebnis" layoutX="302.0" layoutY="104.0" text="Ergebnis:" />
+      <Button fx:id="bt_ressourcenListeAnzeigen" layoutX="347.0" layoutY="377.0" mnemonicParsing="false" onAction="#listeAnzeigen" text="Alle Ressourcen anzeigen" />
+   </children>
+</AnchorPane>

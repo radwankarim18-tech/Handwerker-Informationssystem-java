@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="561.0" prefWidth="603.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="de.oop3.dlg.scene.HauptmenueController">
+   <children>
+      <Label layoutX="188.0" layoutY="33.0" text="Informationssystem">
+         <font>
+            <Font name="System Bold" size="24.0" />
+         </font>
+      </Label>
+      <Button fx:id="bt_alleKundenAnzeigen" layoutX="69.0" layoutY="103.0" mnemonicParsing="false" onAction="#bt_alleKundenAnzeigen" text="Kundenliste verwalten" />
+      <Button fx:id="bt_alleAuftraegeAnzeigen" layoutX="67.0" layoutY="199.0" mnemonicParsing="false" onAction="#bt_alleAuftraegeAnzeigen" text="Auftragsliste verwalten" />
+      <Button fx:id="bt_auftragAnlegen" layoutX="342.0" layoutY="199.0" mnemonicParsing="false" onAction="#bt_auftragAnlegen" text="Auftrag anlegen" />
+      <Button fx:id="bt_kundeAnlegen" layoutX="345.0" layoutY="103.0" mnemonicParsing="false" onAction="#bt_kundeAnlegen" text="Kunde anlegen" />
+      <Button layoutX="451.0" layoutY="473.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="102.0" text="Beenden" />
+      <Button fx:id="bt_ressourceAnlegen" layoutX="336.0" layoutY="290.0" mnemonicParsing="false" onAction="#bt_ressourceAnlegen" text="Ressource anlegen" />
+      <Button fx:id="bt_ressourcenListe" layoutX="60.0" layoutY="290.0" mnemonicParsing="false" onAction="#bt_ressourcenListe" text="Ressourcenliste verwalten" />
+      <Button fx:id="bt_selectAuftragFuerRechnung" layoutX="48.0" layoutY="377.0" mnemonicParsing="false" onAction="#selectAuftragFuerRechnung" text="Auftrag wählen für Rechnung" />
+   </children>
+</AnchorPane>

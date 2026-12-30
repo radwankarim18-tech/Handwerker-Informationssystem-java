@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="459.0" prefWidth="674.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="de.oop3.dlg.scene.AuftragAnlegenController">
+   <children>
+      <Label layoutX="236.0" layoutY="34.0" text="Auftrag anlegen">
+         <font>
+            <Font name="System Bold" size="23.0" />
+         </font>
+      </Label>
+      <TextField fx:id="tf_kundenId" layoutX="48.0" layoutY="120.0" />
+      <TextField fx:id="tf_datum" layoutX="48.0" layoutY="199.0" />
+      <TextField fx:id="tf_beschreibung" layoutX="48.0" layoutY="281.0" />
+      <Button fx:id="bt_backToHauptMenue" layoutX="532.0" layoutY="367.0" mnemonicParsing="false" onAction="#backToHauptMenue" text="Zum Hauptmenü" />
+      <Button fx:id="bt_speichern" layoutX="214.0" layoutY="367.0" mnemonicParsing="false" onAction="#auftragSpeichern" text="Speichern" />
+      <Button fx:id="bt_alleAuftraegeAnzeigen" layoutX="52.0" layoutY="367.0" mnemonicParsing="false" onAction="#alleAuftraegeAnzeigen" text="Aufträge anzeigen" />
+      <Label fx:id="l_ergebnis" layoutX="248.0" layoutY="126.0" prefHeight="197.0" prefWidth="390.0" text="." />
+      <Label layoutX="97.0" layoutY="85.0" text="Kunden-ID:" />
+      <Label layoutX="44.0" layoutY="163.0" text="Datum (dd.MM.yyyy HH:MM):" />
+      <Label layoutX="85.0" layoutY="245.0" text="Beschreibung:" />
+      <Label layoutX="292.0" layoutY="94.0" text="Ergebnis:" />
+      <Button fx:id="bt_alleKundenAnzeigen" layoutX="337.0" layoutY="367.0" mnemonicParsing="false" onAction="#kundenlisteAnzeigen" text="Alle Kunden anzeigen" />
+   </children>
+</AnchorPane>

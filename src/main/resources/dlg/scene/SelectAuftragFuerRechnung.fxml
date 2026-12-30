@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="773.0" prefWidth="510.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="de.oop3.dlg.scene.SelectAuftragRechnungController">
+   <children>
+      <Label layoutX="151.0" layoutY="36.0" text="Beendete Aufträge">
+         <font>
+            <Font name="System Bold" size="23.0" />
+         </font>
+      </Label>
+      <Button fx:id="bt_backToHauptmenue" layoutX="369.0" layoutY="697.0" mnemonicParsing="false" onAction="#backToHauptMenue" text="Zum Hauptmenü" />
+      <Label layoutX="287.0" layoutY="594.0" />
+      <Button fx:id="bt_erstelleRechnung" layoutX="196.0" layoutY="697.0" mnemonicParsing="false" onAction="#SelectAuftrag" text="Rechnung erstellen" />
+      <Button fx:id="bt_aktualisieren" layoutX="31.0" layoutY="697.0" mnemonicParsing="false" onAction="#aktualisieren" text="Aktualisieren" />
+      <TableView fx:id="tv_auftraege" layoutX="31.0" layoutY="88.0" prefHeight="527.0" prefWidth="444.0">
+        <columns>
+          <TableColumn fx:id="tc_auftragId" prefWidth="90.0" text="Auftrag-ID" />
+          <TableColumn fx:id="tc_datum" prefWidth="144.0" text="Datum" />
+            <TableColumn fx:id="tc_status" prefWidth="92.0" text="Status" />
+            <TableColumn fx:id="tc_bezahlt" prefWidth="117.0" text="Bezahlt" />
+        </columns>
+      </TableView>
+      <Label fx:id="l_ergebnis" layoutX="73.0" layoutY="635.0" prefHeight="50.0" prefWidth="369.0" text="." />
+   </children>
+</AnchorPane>
