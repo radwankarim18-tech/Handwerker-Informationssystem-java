@@ -22,6 +22,7 @@ Das ist ein freiwilliges Projekt aus meinem 3. Semester (Wirtschaftsinformatik, 
     Stream API zum Filtern und Aggregieren von Daten
     JUnit 5 für Tests der Anwendungsfälle
     Schichtenarchitektur mit Interfaces (Oberfläche, Anwendungslogik/Verwalter, Datenzugriff)
+    Der gesamte Entwicklungsprozess wurde mit Git versioniert.
 
 **Projektstruktur**
 
